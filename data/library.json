@@ -2,8 +2,70 @@
  "app": "mi-biblioteca",
  "kind": "published",
  "version": 1,
- "publishedAt": null,
- "settings": {},
- "layout": null,
- "books": []
+ "publishedAt": "2026-12-31T05:27:33.194Z",
+ "settings": {
+  "title": "Mi biblioteca",
+  "wall": "noche",
+  "shelfStyle": "mueble",
+  "spineTitles": true,
+  "recLang": "spa"
+ },
+ "layout": {
+  "shelves": [
+   {
+    "items": [
+     {
+      "t": "b",
+      "id": "bd576e1e-8e0c-43f4-ab80-14592f031c14"
+     }
+    ]
+   },
+   {
+    "items": []
+   },
+   {
+    "items": []
+   }
+  ]
+ },
+ "books": [
+  {
+   "id": "bd576e1e-8e0c-43f4-ab80-14592f031c14",
+   "title": "El Juego del Ángel",
+   "subtitle": "",
+   "authors": [
+    "Carlos Ruiz Zafón"
+   ],
+   "year": 2016,
+   "editionYear": 2016,
+   "publisher": "Booket",
+   "isbn": "9788408163442",
+   "language": "Español",
+   "pages": 688,
+   "genres": [
+    "Novela",
+    "Realismo mágico"
+   ],
+   "topics": [],
+   "difficulty": 3,
+   "status": "leyendo",
+   "rating": 5,
+   "startDate": "2026-06-17",
+   "endDate": "",
+   "format": "fisico",
+   "wishlist": false,
+   "description": "En la turbulenta Barcelona de los años 20 un joven escritor obsesionado con un amor imposible recibe la oferta de un misterioso editor para escribir un libro como no ha existido nunca, a cambio de una fortuna y, tal vez, mucho más.\n\nCon estilo deslumbrante e impecable precisión narrativa, el autor de La Sombra del Viento nos transporta de nuevo a la Barcelona de El Cementerio de los Libros Olvidados para ofrecernos una gran aventura de intriga, romance y tragedia, a través de un laberinto de secretos donde el embrujo de los libros, la pasión y la amistad se conjugan en un relato magistral.",
+   "cover": "data/covers/bd576e1e-8e0c-43f4-ab80-14592f031c14.jpg?v=481dee77",
+   "coverColor": "#f1e9cf",
+   "spineColor": "",
+   "spineStyle": 1,
+   "quotes": [],
+   "notes": [],
+   "subjects": [],
+   "olKey": "/works/OL26393789W",
+   "gbId": "",
+   "addedAt": "2026-12-31T03:48:52.352Z",
+   "updatedAt": "2026-12-31T05:20:16.622Z"
+  }
+ ]
 }
