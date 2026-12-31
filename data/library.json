@@ -2,7 +2,7 @@
  "app": "mi-biblioteca",
  "kind": "published",
  "version": 1,
- "publishedAt": "2026-12-31T05:27:33.194Z",
+ "publishedAt": "2026-12-31T05:29:56.037Z",
  "settings": {
   "title": "Mi biblioteca",
   "wall": "noche",
@@ -17,14 +17,13 @@
      {
       "t": "b",
       "id": "bd576e1e-8e0c-43f4-ab80-14592f031c14"
+     },
+     {
+      "t": "d",
+      "id": "384c6bd2-230e-483f-bdd3-6864f65086d1",
+      "kind": "globo"
      }
     ]
-   },
-   {
-    "items": []
-   },
-   {
-    "items": []
    }
   ]
  },
